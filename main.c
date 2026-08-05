@@ -9,7 +9,7 @@ int main()
     
     printf("MUNICIPAL FINANCIAL MANAGEMENT SYSTEM\n");
 
-    printf("\nWelcome to Windhoek Municipality!\n\n");
+    printf("\nWelcome to Windhoek Municipality!\n");
 
     printf("Enter Municipality Name: ");
     scanf("%s", municipalityName);
@@ -20,7 +20,7 @@ int main()
     printf("Enter Population: ");
     scanf("%d", &population);
 
-    printf("\n\n");
+    printf("\n");
     printf("MUNICIPALITY REPORT\n");
 
     printf("Municipality Name : %s\n", municipalityName);
